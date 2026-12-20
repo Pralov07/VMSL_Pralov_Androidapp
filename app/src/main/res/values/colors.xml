@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="al_primary">#1F3C4D</color>
+    <color name="al_primary_dark">#12262F</color>
+    <color name="al_accent">#E0A93B</color>
+    <color name="al_background">#F0F1F3</color>
+    <color name="al_text">#1A2228</color>
+    <color name="al_hint">#6B7680</color>
+    <color name="al_border">#D9DCE0</color>
+    <color name="al_header_sub">#C9D6DE</color>
+</resources>

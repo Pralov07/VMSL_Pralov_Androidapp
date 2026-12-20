@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "565040591975",
+    "project_id": "vmsl-bffaa",
+    "storage_bucket": "vmsl-bffaa.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:565040591975:android:d3d1b5f2f3e342a20510c2",
+        "android_client_info": {
+          "package_name": "com.company.vmsl"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAmuyJ-ov7zYuy_ZAaAvvlU2hJY5tlSjmM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
