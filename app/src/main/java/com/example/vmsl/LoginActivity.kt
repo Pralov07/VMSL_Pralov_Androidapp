@@ -1,4 +1,5 @@
 package com.example.vmsl
+
 import android.content.Intent
 import android.graphics.Color
 import android.os.Bundle
@@ -72,10 +73,12 @@ class LoginActivity : AppCompatActivity() {
 
         btnSignIn.setOnClickListener { attemptLogin() }
 
+        // Opens the Forgot password screen
         tvForgot.setOnClickListener {
-            Toast.makeText(this, "Forgot password clicked", Toast.LENGTH_SHORT).show()
+            startActivity(Intent(this, ForgotPasswordActivity::class.java))
         }
 
+        // Opens the Register screen
         tvCreateAccount.setOnClickListener {
             startActivity(Intent(this, RegisterActivity::class.java))
         }
@@ -134,6 +137,11 @@ class LoginActivity : AppCompatActivity() {
         val who = if (accountType == "garage") "garage \"$garageName\"" else "owner"
         Toast.makeText(this, "Signing in as $who...", Toast.LENGTH_SHORT).show()
 
-
+        // After successful login, open the home screen:
+        // val intent = Intent(this, MainActivity::class.java)
+        // intent.putExtra("accountType", accountType)
+        // intent.putExtra("garageName", garageName)
+        // startActivity(intent)
+        // finish()
     }
 }
